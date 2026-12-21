@@ -1,0 +1,37 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-labelledby="tc-title">
+  <title id="tc-title">清华信息接口平台</title>
+  <defs>
+    <linearGradient id="tc-rear" x2=".8" y2=".88">
+      <stop stop-color="#d1cffb"/>
+      <stop offset=".46" stop-color="#b8a8fc"/>
+      <stop offset="1" stop-color="#9180f4"/>
+    </linearGradient>
+    <radialGradient id="tc-base" cx=".6" cy=".78" r=".93">
+      <stop stop-color="#5107b4"/>
+      <stop offset=".37" stop-color="#741fcb"/>
+      <stop offset=".74" stop-color="#9850f8"/>
+      <stop offset="1" stop-color="#ce94fc"/>
+    </radialGradient>
+    <linearGradient id="tc-glow" x1="0" y1=".24" x2="1" y2=".57">
+      <stop stop-color="#e88cfe" stop-opacity=".12"/>
+      <stop offset=".68" stop-color="#9570ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#cd73da" stop-opacity=".42"/>
+    </linearGradient>
+    <radialGradient id="tc-sheen" cx="0" cy="1" r=".64">
+      <stop stop-color="#df9bf0" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#ef8df7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tc-rim" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#fff" stop-opacity=".76"/>
+      <stop offset=".21" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".93" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#eebeff" stop-opacity=".23"/>
+    </linearGradient>
+    <rect id="tc-face" x="21" y="36" width="98" height="73" rx="18"/>
+  </defs>
+  <rect x="9" y="19" width="96" height="72" rx="17" fill="url(#tc-rear)" stroke="url(#tc-rim)" stroke-width=".36"/>
+  <use xlink:href="#tc-face" fill="url(#tc-base)"/>
+  <use xlink:href="#tc-face" fill="url(#tc-glow)"/>
+  <use xlink:href="#tc-face" fill="url(#tc-sheen)" stroke="url(#tc-rim)" stroke-width=".48"/>
+  <path fill="#fefeff" d="M46 49.5h48q3 0 3 3V60q0 3-3 3H78v30q0 3-3 3H65q-3 0-3-3V63H46q-3 0-3-3v-7.5q0-3 3-3Z"/>
+</svg>

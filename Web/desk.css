@@ -1,0 +1,68 @@
+/* Service details share the dashboard's content column and navigation. */
+.desk{max-width:1280px;margin:0 auto}
+.deskLinks,.deskRow,.deskSelect,.deskProgress,.deskSummary{display:flex;align-items:center;gap:14px}
+.deskLinks{flex-wrap:wrap}
+.deskTerm{margin:-8px 0 16px}
+.deskHeader{gap:18px;min-height:52px}
+.deskHeader .text small{font-size:12px}
+.deskDivider{width:1px;height:32px;background:#dedfeb}
+.deskBack{gap:4px;font-size:14px}
+.deskBack svg{transform:rotate(180deg)}
+.deskHeader .deskLinks{gap:9px}
+.deskPanel+.deskPanel,.deskJump+.deskPanel,.deskPanel+.deskJump{margin-top:16px}
+.deskPanel .section{margin-bottom:12px}
+.deskPanel>.deskHint{margin:-6px 0 10px}
+.deskRow{padding:15px 0;border-top:1px solid var(--line);line-height:1.55;width:100%;justify-content:space-between;white-space:normal}
+.deskRow .text{overflow-wrap:anywhere}
+.deskRow:first-child{border-top:none;padding-top:0}
+.deskRow:last-child{padding-bottom:0}
+button.deskRow:hover strong,.deskRow b,.deskMark b{color:var(--main)}
+.deskJump.card{padding:18px 24px;gap:14px}
+.deskNone{text-align:center;padding:26px 8px}
+.deskMessage{min-height:238px;padding:22px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.deskMessage .ico{color:var(--main)}
+.deskMessage strong{font-size:16px}
+.deskMessage small{max-width:420px;line-height:1.65}
+.deskMessage .deskLinks{margin-top:8px}
+.deskPanel[aria-busy=true] .deskMessage .ico{animation:deskLoading 1.5s linear infinite}
+@keyframes deskLoading{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.deskPanel[aria-busy=true] .deskMessage .ico{animation:none}}
+.deskRole{width:fit-content;margin-bottom:20px}
+.deskSelect{font-size:12px;color:var(--muted);gap:9px;white-space:nowrap;margin:0;flex:none}
+.deskSub{flex-wrap:wrap}
+.deskSelect span{flex:none}
+.deskSelect select{margin:0;width:auto;height:33px;font-size:13px;color:var(--ink);max-width:214px;min-width:96px;padding:7px 10px;border:1px solid #e0dff0;border-radius:8px;background:var(--paper)}
+.deskSelect select:focus-visible{outline:2px solid var(--main)}
+.deskMark,.deskRoomGrid{display:grid;align-items:center;gap:12px;grid-template-columns:minmax(154px,2fr) minmax(108px,1.1fr) repeat(3,minmax(58px,.5fr));font-variant-numeric:tabular-nums}
+.deskMark{padding:15px 12px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;-webkit-user-select:text}
+.deskMark:last-child{border:0}
+.deskMark>:nth-child(n+3){text-align:center}
+.desk .head{font-size:12px;color:#6d6b88}
+.deskMark.head{background:var(--bg);border:0;border-radius:9px;padding-block:11px}
+.deskProgress{padding:6px 0 20px}
+.deskProgress progress{accent-color:var(--main);flex:1;height:10px}
+.deskPager{justify-content:flex-end;margin-top:24px}
+.deskDays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));background:var(--bg);padding:5px;border-radius:14px;gap:4px}
+.deskDays button{flex-direction:column;padding:10px 4px;white-space:normal;border-radius:10px;gap:4px;text-align:center;overflow-wrap:anywhere}
+.deskDays button small{font-size:11px}
+.deskDays button:hover{background:#ebe8fc}
+.deskDays button.chosen{background:var(--main);color:white;box-shadow:0 2px 4px #5547b229}
+.deskDays .chosen small{color:#fff}
+.deskSummary{margin:22px 0 12px;justify-content:space-between}
+.deskRoomUpdate{display:flex;align-items:center;gap:10px;border-radius:10px;padding:11px 14px;margin-bottom:16px;background:var(--bg);color:var(--main);font-size:13px}
+.deskRoomUpdate span{flex:1;line-height:1.55}
+.deskRoomUpdate.warning{background:#fff4e5;color:#85500a}
+@media(prefers-reduced-motion:no-preference){.deskRoomUpdate:not(.warning) .ico{animation:deskLoading 1.5s linear infinite}}
+/* Layout the visible rows immediately, defer only the long tail. */
+.deskRoomGrid:nth-child(n+28){content-visibility:auto;contain-intrinsic-block-size:auto 45px}
+.deskRoomGrid{grid-template-columns:minmax(86px,1.55fr) repeat(6,minmax(0,1fr));gap:8px;padding:7px 0;overflow-wrap:anywhere}
+.deskRoomGrid span{text-align:center;font-size:12px}
+.deskRoomGrid.head>span:first-child{text-align:left}
+.deskRoomGrid:not(.head) span{padding:8px 2px;border-radius:7px}
+.deskRoomGrid .free{background:#e4f7ef;color:#117657}
+.deskRoomGrid .courseUse{background:#e9effe;color:#335fa7}
+.deskRoomGrid .examUse{background:#ffeded;color:#ad434e}
+.deskRoomGrid .bookUse{background:#fff0dc;color:#985d16}
+.deskRoomGrid .disabledUse{background:#f2f3f7;color:#686d84}
+.deskRoomGrid .picked{box-shadow:inset 0 0 0 1px #74c2a9}
+@media(max-width:1100px){.deskSelect select{max-width:145px}.deskRoomGrid{gap:6px}.deskJump.card{padding:16px;gap:10px}.deskJump small{white-space:normal}.deskSub .deskLinks{gap:10px}}

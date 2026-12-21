@@ -1,0 +1,296 @@
+/* Course index and service directory */
+[aria-disabled="true"]{opacity:.6}
+aside .divider{margin-block:20px}
+aside .foot{padding-top:16px}
+.find,.filterLine,.resourceHead,.resourceRow,.libLinks,.hallTitle,.quantity,.hallActions,.floorLine,.sectionCount,.record,.dateRow,.seatHeader{display:flex;align-items:center}
+.filterLine,.resourceRow,.sectionCount,.record,.dateRow{gap:13px}
+.find{position:relative;flex:1;max-width:380px;min-width:150px}
+.find .ico{position:absolute;left:11px;color:var(--muted);pointer-events:none}
+.find input{padding:8px 10px 8px 34px;font-size:13px;height:36px;line-height:18px;border-radius:10px;-webkit-appearance:none}
+.find input::placeholder{color:#9291a8}
+.filterLine select{width:24%;min-width:130px;max-width:220px;font-size:13px;height:36px;border-radius:10px}
+.filterLine>small{margin-left:auto;white-space:nowrap;font-size:12px}
+.resourceCard{padding-bottom:6px}
+.resourceRow{border-top:1px solid #f1f0f6;gap:8px}
+.resourceRow .row{flex:1;min-width:0;gap:14px;padding:15px 0}
+.resourceHead{justify-content:space-between;margin:22px 0 10px;color:#686581;font-size:13px}
+.resourceHead small,.fileTime{font-size:12px}
+.resourceRow .row strong{font-size:14.5px}
+.resourceRow .row small{font-size:12px}
+.resourceRow .ib{flex:none}
+.resourceRow .ib:last-child{color:var(--main)}
+.resourceRow .fileTime{text-align:right;min-width:102px;margin-right:8px}
+.docIcon{display:grid;place-items:center;flex:none;width:42px;height:45px;border-radius:11px;color:var(--deep);background:var(--tint);font:650 11.5px -apple-system,sans-serif;letter-spacing:-.1px}
+.pinService{color:#a6a6bd}
+.pinService.pinned{color:#d1981e}
+.pinned svg{fill:#ffdc7c}
+.loadMore{display:flex;margin:10px auto}
+.fine{margin:13px 3px 5px;font-size:12.5px;color:#86859b;line-height:1.65}
+.serviceTools .find{max-width:245px}
+.serviceGrid,.hallGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.serviceCard.card{position:relative;padding:0;overflow:hidden}
+.serviceCard:hover,.libraryCard:hover{border-color:#d7d0ee;box-shadow:0 4px 14px #63518b0a}
+.serviceBody{width:100%;display:grid;padding:18px;grid-template-columns:42px minmax(0,1fr);column-gap:13px;row-gap:6px;align-items:center;justify-items:start}
+.serviceBody .symbol{background:var(--tint);color:var(--deep);width:42px;height:42px;grid-row:1/3;border-radius:12px;align-self:start}
+.serviceBody strong{font-size:15px;max-width:calc(100% - 23px);overflow:hidden;text-overflow:ellipsis;line-height:1.4}
+.serviceBody small{font-size:12px;white-space:normal;line-height:1.52;min-height:1.52em}
+.serviceBody .via{display:inline-flex;grid-column:2;font-size:11.5px;color:var(--deep);gap:4px;align-items:center;margin-top:5px}
+.serviceCard>.ib{position:absolute;top:12px;right:10px}
+.dates{margin-bottom:17px;padding-block:17px}
+.dates .section{margin-bottom:6px}
+.dates h2,.seatHeader h2{font-size:16px}
+.dates h2 small{font-weight:430}
+.dateRow,.record{border-top:1px solid var(--line);padding:12px 0}
+.dateRow:last-child,.record:last-child{padding-bottom:0}
+.dateRow strong{flex:1;overflow-wrap:anywhere}
+.dateRow small{font-variant-numeric:tabular-nums}
+/* Library */
+.seatHeader{height:auto;min-height:30px;margin:0 1px 14px}
+.seatHeader .tag{font-size:11px;letter-spacing:0}
+.libraryCard.card{padding:20px 21px 14px}
+.hallTitle{gap:9px}.hallTitle h2{font-size:16.5px}.hallTitle small{font-size:12.5px}
+.quantity{gap:10px;align-items:baseline;margin:15px 0 10px}
+.quantity b{font-size:31px;font-weight:615;letter-spacing:-.8px;font-variant-numeric:tabular-nums}
+.quantity small{font-size:12px}
+.meter{height:6px;background:#f0f0f6;border-radius:8px;overflow:hidden}
+.meter span{display:block;border-radius:8px;height:100%;background:var(--color)}
+.hallActions{justify-content:space-between;margin-top:16px;gap:8px}
+.hallActions .more{color:#79768e}
+.hallActions .more:hover{color:var(--main)}
+.reserve{padding:7px 11px;border-radius:9px;color:#6148bd;background:#f1eefe;gap:5px;font-size:12.5px;font-weight:550}
+.reserve:hover{background:#e8e2fc}
+.libLinks{background:white;border:1px solid var(--line);padding:16px 0;border-radius:15px;margin-top:18px}
+.quickLink{gap:9px;flex:1;color:#524f6e;padding:3px 0;font-weight:500;font-size:13px}
+.quickLink+.quickLink{border-left:1px solid var(--line)}
+.quickLink .ico:first-child,.quickLink:hover{color:var(--main)}
+.quickLink .ico:last-child{color:#a5a3bd}
+.floorLine{gap:9px;flex-wrap:wrap;padding:8px 0 19px}
+.sectionCount{padding:13px 0;border-top:1px solid var(--line)}
+.sectionCount strong{flex:1}
+.infoError{margin-bottom:13px}
+.record strong{overflow-wrap:anywhere}
+.record small{display:block}
+.tag.bookingStatus{gap:6px;padding:1px 9px;border-radius:7px;font-weight:550;line-height:23px;color:#566077;background:#eff1f6;white-space:normal;max-width:40%;overflow-wrap:anywhere}
+.bookingStatus::before{content:"";width:6px;height:6px;border-radius:50%;flex:none;background:currentColor}
+.bookingStatus.booking-reserved{color:#2259ad;background:#e8f1ff}
+.bookingStatus.booking-active{color:#0b7150;background:#dcf6eb}
+.bookingStatus.booking-pending{color:#914b05;background:#fff0d5}
+.bookingStatus.booking-alert{color:#b12d42;background:#ffe9ed}
+.bookingStatus.booking-cancelled{color:#765584;background:#f3ebfa}
+.roomRow>.bookingStatus{margin-left:auto}
+@media(max-width:1120px){
+  .serviceTools .tabs button{padding-inline:10px}
+  .serviceTools .find{max-width:175px}
+  .serviceGrid,.hallGrid{gap:11px}
+  .serviceBody{padding:15px 12px;column-gap:9px;grid-template-columns:34px minmax(0,1fr)}
+  .serviceBody .symbol{width:34px;height:35px}
+  .serviceBody strong{font-size:14px}
+  .serviceCard>.ib{right:6px;top:10px}
+  .libraryCard.card{padding-inline:16px}
+  .resourceRow .fileTime{margin-right:0;min-width:87px}
+}
+@media(max-height:780px){
+  aside .divider{margin-block:13px}
+  aside .foot{padding-top:10px}
+  aside nav{gap:3px}
+  .serviceCard.card:not(.week){padding:0}
+  .quantity{margin:8px 0}.quantity b{font-size:27px}
+  .hallActions{margin-top:11px}
+  .resourceRow .row{padding-block:11px}
+  .libLinks{margin-top:10px;padding-block:12px}
+  .dialog .source{padding-block:11px}
+}
+.spotNote{color:#67637e;font-size:13px;line-height:1.6;margin:3px 0 12px}
+.spotGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:7px;max-height:235px;overflow:auto;padding:0 0 15px}
+.spotGrid .line{font-size:12px;color:var(--main);background:#f8f6ff;border-color:#e7e1fc;border-radius:8px;min-width:0;white-space:normal;overflow-wrap:anywhere;height:auto;min-height:30px;padding:5px}
+.spotGrid .line:hover{background:#ede7ff}
+.examList{margin:12px 0 16px}
+.examList .row+.row{border-top:1px solid var(--line)}
+.examList .row>span{font-size:13px;color:#6d658b;font-variant-numeric:tabular-nums}
+@media(max-width:1080px){.pager .tabs button{padding-inline:9px}.pager{gap:5px}.pager>strong{font-size:13px}}
+
+/* Detail attachments share the file palette with the course resources view. */
+.dialog.wide:has(.illustrated,.picturePending){width:min(672px,92vw)}
+.picturePending{display:flex;gap:8px;align-items:center;justify-content:center;min-height:72px;color:var(--muted);background:var(--bg);border-radius:12px;font-size:13px}
+.picturePending .ico{color:var(--main)}
+.attachmentHead:has(small:only-child:empty){display:none}
+.schoolProse.illustrated{max-height:47vh}
+.inlinePicture{display:flex;flex-direction:column;gap:6px;max-width:100%;margin:auto;cursor:zoom-in;border-radius:9px}
+.inlinePicture img{display:block;max-width:100%;height:auto;border-radius:8px;background:white;box-shadow:0 0 0 1px var(--line)}
+.inlinePicture span{display:flex;gap:4px;align-items:center;font-size:12px;color:var(--main)}
+.inlinePicture:hover span{text-decoration:underline}
+.pictureUnavailable{font-size:13px;line-height:1.55;color:var(--muted);padding:10px 14px;border:1px dashed var(--line);border-radius:9px}
+#pictureViewer{border:0;border-radius:16px;padding:0;width:94vw;height:92vh;background:var(--bg);color:var(--ink);box-shadow:0 18px 72px #18123850;overflow:hidden}
+#pictureViewer[open]{display:flex;flex-direction:column}
+#pictureViewer::backdrop{background:#14132d87;backdrop-filter:blur(6px)}
+.pictureTools{display:flex;gap:10px;align-items:center;padding:10px 14px 10px 20px;background:var(--paper);border-bottom:1px solid var(--line)}
+.pictureTools strong{flex:auto}
+.pictureTools button{height:30px;padding:0 9px;color:var(--main);border-radius:7px}
+.pictureTools button:hover{background:var(--soft)}
+.pictureCanvas{flex:1;min-height:0;overflow:auto;display:flex;overscroll-behavior:contain}
+.pictureCanvas img{flex:none;max-width:100%;max-height:100%;margin:auto;cursor:zoom-in;background:white;object-fit:contain}
+.pictureCanvas.zoomed img{max-width:none;max-height:none;cursor:zoom-out}
+.clipBadge,.attachmentHead,.attachmentHead strong,.attachedFile,.fileHint{display:flex;align-items:center}
+.clipBadge{display:inline-flex;vertical-align:middle;gap:3px;color:var(--main);font:540 12px -apple-system,sans-serif;margin-right:6px}
+#attachments{margin-top:16px}
+.attachmentHead{gap:10px;min-height:26px;margin-bottom:7px}
+.attachmentHead strong{gap:6px;flex:none}
+.attachmentHead strong span{color:var(--muted);font-variant-numeric:tabular-nums}
+.attachmentHead strong .ico{color:var(--main)}
+.attachmentHead small{flex:1;line-height:1.5}
+.attachmentRefresh,.fileDownload{color:var(--main);font-weight:520;font-size:13px;gap:5px;flex:none;border-radius:8px}
+.attachmentRefresh{padding:5px 8px;margin-right:-6px}
+.attachmentRefresh:hover{background:var(--soft)}
+.attachedList{border:1px solid var(--line);border-radius:13px;padding:0 14px}
+.attachedFile{gap:12px;padding:12px 0}
+.attachedFile+.attachedFile{border-top:1px solid var(--line)}
+.attachedFile .docIcon{width:40px;height:41px;border-radius:9px;font-size:10.5px}
+.fileLabel{flex:1;min-width:0;overflow-wrap:anywhere;-webkit-user-select:text}
+.fileLabel strong{display:block;line-height:1.5;unicode-bidi:isolate}
+.fileLabel small{display:block;margin-top:3px;font-size:12px}
+.fileDownload{padding:8px 12px;background:var(--soft)}
+.fileDownload:hover{background:var(--main);color:white}
+.fileHint{gap:6px;overflow-wrap:anywhere}
+
+
+/* In-app forms and server receipts */
+#direct .subject{margin-bottom:14px}
+#direct .actions{flex-wrap:wrap}
+.directFacts{margin:14px 0;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:4px 16px}
+.directRow,.workFile,.workTitle,.roomRow,.directWait,.directWarn{display:flex;align-items:center;gap:12px}
+.directRow{padding:12px 0;line-height:1.48}
+.directRow+.directRow,.roomRow+.roomRow{border-top:1px solid var(--line)}
+.directRow small{flex:none;width:78px}
+.directRow strong{overflow-wrap:anywhere;-webkit-user-select:text}
+.workTitle{justify-content:space-between;color:var(--ink);font-weight:560}
+.workTitle small{font-weight:400;letter-spacing:.4px}
+#workAnswer{resize:vertical;min-height:116px;max-height:33vh;line-height:1.65;background:#fcfcfe}
+.workFile{margin:15px 0}
+.workFile span{color:#686980;font-size:13px;overflow-wrap:anywhere;flex:1}
+.reviewText{max-height:26vh}
+.directWait,.directWarn{margin:15px 0;padding:15px 16px;line-height:1.6;overflow-wrap:anywhere;border-radius:12px;font-size:13.5px;color:var(--main);background:var(--soft)}
+.directWarn,.directWait.uncertain{color:#91532a;background:#fff2e5}
+.directWarn .more{display:flex;margin-top:7px}
+.directWait.confirmed{color:#197361;background:#e6f7f0}
+.roomTabs{margin-top:8px;width:max-content}
+.roomRows{max-height:38vh;overflow-y:auto;margin-top:16px;padding-right:4px}
+.roomRow{padding:12px 1px;justify-content:space-between}
+.roomRow>div{min-width:0;overflow-wrap:anywhere}
+.roomRow small{display:block;margin-top:5px}
+#direct .fields label{min-width:0}
+#direct .fields select{max-width:100%}
+#direct .actions .more{margin-right:auto}
+
+
+#transfer{display:flex;gap:16px;align-items:center;position:fixed;right:20px;bottom:20px;max-width:65vw;padding:14px 18px;z-index:13;background:white;box-shadow:0 7px 36px #22194028;border:1px solid var(--line);font-size:13px;border-radius:12px}
+#transfer span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+
+/* Shared time scale keeps every room aligned, including shorter opening days. */
+.dialog.wide:has(#roomKind){width:min(790px,92vw);padding:26px 30px}
+.dialog:has(#roomKind) .roomTabs{position:absolute;right:69px;top:37px;margin:0}
+.dialog:has(#roomKind) .subject{margin:10px 0 4px}
+.dialog:has(#roomKind) .fields label{margin-top:11px}
+.dialog:has(#roomKind) .actions{margin-top:14px}
+.roomBoard{--edge:5px;--name:130px;--choose:101px}
+.timelineMeta,.timelineLegend,.timelineLegend span{display:flex;align-items:center}
+.timelineMeta{justify-content:space-between;margin:19px 0 10px;color:#706f88;font-size:12px}
+.timelineMeta small,.roomBoard small,.roomCaption{font-size:12px;font-weight:400;color:#75758d}
+.timelineLegend{column-gap:18px;row-gap:6px;flex-wrap:wrap}
+.timelineLegend span{gap:6px;color:#595971}
+.timelineLegend i{width:13px;height:10px;border-radius:3px;display:inline-block}
+#direct .roomLine{display:grid;grid-template-columns:var(--name) minmax(0,1fr) var(--choose);column-gap:16px;align-items:center;padding:11px var(--edge)}
+#direct .timeHead{padding-block:4px 7px;background:#f8f8fc;border-radius:7px}
+.timeHead small:last-child,.roomLine .noSlot{text-align:center}
+.roomLine>.line{padding:0 10px;min-height:31px;height:31px;font-size:12.5px;justify-self:center;color:var(--main);border-color:#dcd6f5}
+.roomLine>.line:hover{background:var(--soft)}
+.roomLine strong{display:block;font-weight:600;font-size:14px}
+.roomLine>div:first-child small{margin-top:3px}
+.roomBoard .roomRows{margin:0;padding:0;max-height:min(42vh,calc(87vh - 337px));min-height:56px;overflow-x:hidden}
+.roomLine:hover{background:#fafafd}
+.roomCaption{display:block;line-height:1.6;margin-top:8px}
+.timeTicks{position:relative;height:22px;line-height:22px;color:#77788e;font-size:11.5px;font-variant-numeric:tabular-nums}
+.timeTicks span{position:absolute;transform:translateX(-50%)}
+.timeTicks span:first-child{transform:none}
+.timeTicks span:last-child{transform:translateX(-100%)}
+.roomTrack{height:20px;position:relative;isolation:isolate;overflow:hidden;border-radius:6px;background:#e9eaf2}
+.slot.free{background:#69c6b1}
+.slot.busy{background:repeating-linear-gradient(130deg,#8875d6 0 4px,#9f8ce4 4px 7px)}
+.slot.off{background:#e9eaf2}
+.slot.picked{background:#244c77;box-shadow:inset 0 0 0 2px #193c63;border-radius:4px}
+.roomTrack .slot{position:absolute;inset-block:0;padding:0;box-shadow:inset 1px 0 #ffffff60}
+.roomTrack button.slot.free:hover,.roomTrack button.slot.free:focus-visible{background:#28aa90;outline:2px solid #167c6b;outline-offset:-2px}
+.roomTrack>i,.roomTrack>b{position:absolute;inset-block:0;background:#ffffff84;width:1px;pointer-events:none}
+.roomTrack>b{background:#34334c;width:2px;box-shadow:0 0 0 1px #fff}
+#roomPreview .roomTrack{height:24px}
+#roomPreview .timeTicks{margin-bottom:4px}
+#roomPreview .timelineMeta{margin:15px 0 6px}
+@media(max-height:760px){
+  .dialog.wide:has(#roomKind){padding-block:21px}
+  #direct .roomLine:not(.timeHead){padding-block:8px}
+  .roomBoard .roomRows{max-height:calc(87vh - 322px)}
+}
+.roomTrack .slot.busy.elapsed{background:repeating-linear-gradient(130deg,#c9c8dd 0 4px,#e1e0ef 4px 7px)}
+
+/* The plan scales as one unit with its percent-based seat rectangles. */
+#seatPlan{margin:1px 0 17px;min-width:0;scroll-margin:12px}
+.planNote,.planHeader,.planActions,.mapLegend,.mapLegend span,.mapZoom,.mapFoot{display:flex;align-items:center}
+.planNote{font-size:13px;color:var(--muted);padding:11px 0;gap:8px}
+.planHeader{gap:15px;flex-wrap:wrap;padding:5px 0 12px}
+.planHeader strong{font-size:14px;overflow-wrap:anywhere}
+.planActions{margin-left:auto;gap:14px}
+.mapLegend{gap:12px;font-size:12px;color:#68677d}
+.mapLegend span{gap:5px;white-space:nowrap}
+.mapLegend i{width:10px;height:10px;border-radius:3px;background:#008969}
+.mapLegend span:nth-child(2) i{background:#72788a}
+.mapLegend span:nth-child(3) i{background:#b56124}
+.mapZoom{border:1px solid #e0dfec;background:#fff;border-radius:9px;overflow:hidden}
+.mapZoom button{width:32px;height:29px;font-size:17px;color:var(--main);font-weight:550}
+.mapZoom button:nth-child(2){width:54px;border-inline:1px solid #ecebf3;font-size:12px;font-weight:500;font-variant-numeric:tabular-nums}
+.mapZoom button:hover:not(:disabled){background:var(--soft)}
+.mapZoom button:disabled{cursor:default;color:#c2c4d1}
+.mapZoom button:focus-visible{outline-offset:-3px}
+.mapView{position:relative;background:#f7f7fa;overflow:auto;overscroll-behavior:contain;aspect-ratio:1366/768;width:100%;border-radius:12px;scrollbar-width:thin;scrollbar-color:#aba8c7 #f4f3fa}
+.mapCanvas{position:relative;aspect-ratio:1366/768;container-type:inline-size;isolation:isolate}
+.mapCanvas img{display:block;width:100%;height:100%;position:absolute;inset:0;pointer-events:none;filter:saturate(.7)}
+.mapCanvas.reference img{filter:grayscale(1);opacity:.72}
+.mapSeat{position:absolute;display:flex;align-items:center;justify-content:center;line-height:1;font-weight:650;font-variant-numeric:tabular-nums;border-radius:24%;background:#72788a;color:white;letter-spacing:-.03em;padding:0;white-space:nowrap}
+.mapSeat.repair{background:#b56124}
+.mapSeat.free{background:#008969;box-shadow:0 0 0 .06cqw #fff}
+.mapSeat.lit,.mapSeat:focus-visible{background:#5a3dc3;box-shadow:0 0 0 2px white,0 0 0 4px #684edc;z-index:2;outline:none}
+.mapSeat:not(button).lit{background:#51566a}
+.mapFoot{justify-content:space-between;gap:10px;font-size:12.5px;line-height:1.6;margin-top:8px;color:#74768e}
+.mapFoot small{font-size:11px;white-space:nowrap}
+#seatHint.lit{color:var(--main);font-weight:600}
+.spotGrid .line.lit{color:white;background:var(--main)}
+
+
+.planDay{font-size:12px;font-variant-numeric:tabular-nums;color:#63637c}
+.mapSeat:hover::after,.mapSeat:focus-visible::after{content:attr(data-caption);position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#28243e;color:white;padding:7px 9px;font:500 12px/1.2 -apple-system,"PingFang SC",sans-serif;border-radius:7px;pointer-events:none;white-space:nowrap;letter-spacing:normal;box-shadow:0 3px 10px #1b143730}
+.mapBack{position:absolute;left:89.239%;top:86.328%;width:9.224%;height:12.37%;border-radius:6px}
+.mapBack:hover{box-shadow:inset 0 0 0 2px #9271ee;background:#8863dc16}
+.mapSeat{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+
+
+/* Personal calendar, exam venues and published academic dates. */
+.calendarSync,.calendarSync>small{display:flex;align-items:center;gap:7px}
+.calendarSync{margin:-6px 0 14px;justify-content:space-between;flex-wrap:wrap}
+.calendarSync .pager{gap:15px}
+.weekTools{flex-wrap:wrap}
+.examList .row>.examTime{min-width:110px;text-align:right;font-weight:500;letter-spacing:.2px}
+.examList .row>span.tag{font-size:12px;color:var(--main)}
+.examList .row>span.tag.green{color:#258468}
+.examDate{display:grid;gap:4px;min-width:86px;border-right:1px solid var(--line);margin-right:6px}
+.examDate b{font-size:15px;font-weight:580;color:var(--main)}
+.examDate small{font-size:12px}
+.examList .row{padding:17px 0}
+.examList .row strong{font-size:15px}
+.examRooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.examRooms button{border:1px solid var(--line);padding:13px 12px;border-radius:10px;white-space:normal;overflow-wrap:anywhere;justify-content:flex-start;font-size:14px}
+.examRooms button .ico{color:var(--muted)}
+.examRooms button:hover,.examRooms button.selected{background:var(--soft);border-color:#bbadfe;color:var(--main)}
+.examRooms button.selected .ico,.examRooms button small{color:var(--main)}
+.examRooms button small{margin-left:auto;white-space:nowrap}
+.allDay>div{display:grid;gap:3px;padding:4px;min-width:0}
+.allDay .tag{height:auto;line-height:1.5;padding:4px 6px;text-align:center}
+@media(max-width:1140px){.weekTools .tabs button{padding-inline:8px}.weekTools{gap:7px}.weekTools .pager{gap:5px}.weekTools .pager strong{font-size:13px}#jump{max-width:115px}}

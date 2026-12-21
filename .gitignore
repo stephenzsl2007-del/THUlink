@@ -1,0 +1,35 @@
+# macOS and local IDE state
+.DS_Store
+._*
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+.build/
+DerivedData/
+
+# Build output, local tests and screenshots
+/build/
+/check/
+/check[0-9]*/
+/*.noindex/
+*.app/
+*.dSYM/
+*.log
+*.zip
+*.dmg
+*.pkg
+node_modules/
+
+# Local account and website data
+.env
+.env.*
+*.keychain*
+*.p12
+*.p8
+*.pem
+*.mobileprovision
+*.cookies
+*.sqlite*
+*.har
+/data/
+/cache/
